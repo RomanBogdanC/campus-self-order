@@ -113,6 +113,10 @@ public class UiPreviewServlet extends HttpServlet {
             return name;
         }
 
+        public String getItemName() {
+            return name;
+        }
+
         public double getUnitPrice() {
             return unitPrice;
         }

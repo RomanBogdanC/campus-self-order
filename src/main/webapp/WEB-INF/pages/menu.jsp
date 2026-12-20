@@ -1,9 +1,9 @@
-<%@ page pageEncoding="UTF-8" %>
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
-<nav class="navbar navbar-expand-md navbar-drk bg-dark fixed-top no-print">
+<nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top no-print">
     <div class="container">
         <a class="navbar-brand" href="${pageContext.request.contextPath}/Menu">Campus Self-Order</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-targer="#mainNav">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -30,7 +30,7 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link ${activePage eq 'AdminItems' ? 'active' : ''}"
-                            href="${pageContext.request.contextPath}/admin/Items">Items</a>
+                           href="${pageContext.request.contextPath}/admin/Items">Items</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link ${activePage eq 'AdminOrders' ? 'active' : ''}"
@@ -42,7 +42,7 @@
                     </li>
                 </c:if>
 
-                <c:if test="${sessionScope.loggedUser.role eq 'KITCHEN' or sessionScope.loggedUser eq 'MANAGER'}">
+                <c:if test="${sessionScope.loggedUser.role eq 'KITCHEN' or sessionScope.loggedUser.role eq 'MANAGER'}">
                     <li class="nav-item">
                         <a class="nav-link ${activePage eq 'Kitchen' ? 'active' : ''}"
                            href="${pageContext.request.contextPath}/kitchen/Orders">Kitchen</a>
@@ -60,12 +60,12 @@
                             <a class="nav-link" href="${pageContext.request.contextPath}/Logout">Logout</a>
                         </li>
                     </c:when>
-                    <C:otherwise>
+                    <c:otherwise>
                         <li class="nav-item">
                             <a class="nav-link ${activePage eq 'Login' ? 'active' : ''}"
                                href="${pageContext.request.contextPath}/Login">Login</a>
                         </li>
-                    </C:otherwise>
+                    </c:otherwise>
                 </c:choose>
             </ul>
         </div>

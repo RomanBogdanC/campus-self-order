@@ -23,11 +23,12 @@
 </head>
 <body>
     <jsp:include page="/WEB-INF/pages/menu.jsp" />
+
     <main class="container mt-4">
         <jsp:doBody />
     </main>
 
-    <jsp:include page="WEB-INF/pages/footer.jsp" />
+    <jsp:include page="/WEB-INF/pages/footer.jsp" />
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
